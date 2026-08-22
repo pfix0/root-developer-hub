@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 600" role="img" aria-label="ROOT for Technology and Artificial Intelligence">
+  <title>ROOT — horizontal lockup</title>
+  <style>
+    .wordmark{ font-family:"Space Grotesk","Inter","Helvetica Neue",Arial,sans-serif; font-weight:700; letter-spacing:.02em; fill:#0E1010; }
+    .tagline{ font-family:"Inter","Helvetica Neue",Arial,sans-serif; font-weight:500; fill:#4A4A4A; letter-spacing:.04em; }
+  </style>
+
+  <!-- Wordmark on the left -->
+  <text x="40" y="335" class="wordmark" font-size="180">ROOT</text>
+  <rect x="44" y="370" width="120" height="10" fill="#4CBBEB"/>
+  <text x="40" y="410" class="tagline" font-size="26">for Technology and Artificial Intelligence</text>
+
+  <!-- Mark on the right -->
+  <g transform="translate(800 0)">
+    <path fill="#0E1010" d="M80 80 H210 V120 H120 V480 H210 V520 H80 Z"/>
+    <path fill="#0E1010" d="M520 80 V520 H390 V480 H480 V120 H390 V80 Z"/>
+    <g transform="translate(155.5 460) scale(0.457 -0.457)" fill="#0E1010">
+      <path d="M66 0V700H370Q436 700 485.0 677.0Q534 654 561.0 612.0Q588 570 588 513V501Q588 438 558.0 399.0Q528 360 484 342V324Q524 322 546.0 296.5Q568 271 568 229V0H436V210Q436 234 423.5 249.0Q411 264 382 264H198V0ZM198 384H356Q403 384 429.5 409.5Q456 435 456 477V487Q456 529 430.0 554.5Q404 580 356 580H198Z"/>
+    </g>
+    <rect x="408" y="408" width="56" height="56" fill="#4CBBEB"/>
+  </g>
+</svg>
